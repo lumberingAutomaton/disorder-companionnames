@@ -1,4 +1,4 @@
-# HideCompanionNames
+# Disorder - Companion Names
 
 A World of Warcraft: Forever addon that keeps the names of friendly pets and companions hidden.
 
@@ -12,7 +12,7 @@ Each time you log in or change zones, the addon turns the setting off again. It 
 
 ## Install
 
-Copy or symlink this folder into `World of Warcraft/_forever_/Interface/AddOns/HideCompanionNames`, then restart the game.
+Copy or symlink this folder into `World of Warcraft/_forever_/Interface/AddOns/Disorder_CompanionNames`, then restart the game.
 
 ## Compatibility
 
